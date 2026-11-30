@@ -1,0 +1,6 @@
+# Geschützte Angebote: nur die Startseite und die verschlüsselten Pakete gehören ins Repo,
+# nie Klartext oder Passwörter (die liegen in homepage/angebote_klartext/, außerhalb dieses Repos).
+angebote/**
+!angebote/index.html
+!angebote/pakete/
+!angebote/pakete/*.bin
