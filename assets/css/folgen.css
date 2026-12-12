@@ -38,3 +38,13 @@
 .folgen-block .nebenweg { margin: 18px 0 0; font-size: .92rem; }
 .folgen-block .nebenweg a { color: #fff; }
 .raus { display: inline-block; vertical-align: -1px; }
+
+/* Kennzahlen: drei echte Werte statt „0 Cookies“ (13.12.2026) */
+.kennzahlen { grid-template-columns: repeat(3, 1fr); max-width: 540px; }
+
+/* Schmale Handys (375 px): Logo, Abonnieren und Instagram passen in eine Zeile */
+@media (max-width: 400px) {
+  .marke { font-size: 1.12rem; gap: 8px; }
+  .knopf-abo { padding: 0 11px; gap: 5px; font-size: .88rem; }
+  .kopf-folgen { gap: 6px; }
+}
