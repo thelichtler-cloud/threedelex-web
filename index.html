@@ -6,137 +6,127 @@
 <title>threedelex</title>
 <meta name="description" content="Selbst konstruierte und gedruckte 3D-Teile für den Alltag, entstanden mit KI-Hilfe.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="theme-color" content="#0f1a2b">
+<meta name="theme-color" content="#d9dbd6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151614" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="assets/bilder/zeichen.png">
 <link rel="stylesheet" href="assets/css/stil.css">
+<link rel="stylesheet" href="assets/css/werkstatt.css">
 <script>document.documentElement.classList.add("js")</script>
 </head>
-<body>
+<body class="start">
+<a class="sprung" href="#inhalt">Zum Inhalt</a>
 <header class="kopf">
   <div class="huelle">
-    <a class="marke" href="index.html"><img src="assets/bilder/zeichen.png" alt="" width="34" height="34"><span>threedelex</span></a>
-    <nav aria-label="Hauptnavigation"><ul class="nav"><li><a href="index.html" aria-current="page">Start</a></li><li><a href="projekte/index.html">Projekte</a></li><li><a href="werkzeuge/index.html">Werkzeuge</a></li></ul></nav>
+    <a class="marke" href="index.html"><span class="etikett-marke">threedelex</span></a>
+    <nav aria-label="Hauptnavigation"><button type="button" class="menue-knopf" aria-expanded="false" aria-controls="hauptmenue">Menü</button><ul class="nav" id="hauptmenue"><li><a href="index.html" aria-current="page">Start</a></li><li><a href="projekte/index.html">Projekte</a></li><li><a href="werkzeuge/index.html">Werkzeuge</a></li></ul></nav>
+    <div class="folgen-kopf"><a class="k-abo" href="https://www.youtube.com/@threedelex?sub_confirmation=1" rel="noopener"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><span>Abonnieren</span></a><a class="k-ig" href="https://www.instagram.com/threedelex/" rel="noopener" aria-label="Instagram @threedelex"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false" fill="currentColor"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a></div>
   </div>
 </header>
-<div class="buehne"><span class="schwebe s1" aria-hidden="true"><img src="assets/bilder/schwebe_sirup.webp" alt="" width="300" height="300"></span><span class="schwebe s2" aria-hidden="true"><img src="assets/bilder/schwebe_briefbox.webp" alt="" width="300" height="300"></span><span class="schwebe s3" aria-hidden="true"><img src="assets/bilder/schwebe_halter.webp" alt="" width="300" height="300"></span><div class="huelle">
-  <h1 class="auf" aria-label="Teile für den Alltag. Selbst konstruiert, gedruckt und getestet.">Teile für den Alltag.<br>Selbst <span class="wechsel" data-woerter="konstruiert|gedruckt|getestet|gefilmt"><span class="wort">konstruiert</span></span>.</h1>
-  <svg class="welle auf" viewBox="0 0 320 34" aria-hidden="true"><path d="M6 18 C 60 30, 110 4, 160 14 S 260 30, 300 14"/><circle cx="306" cy="12" r="7"/></svg>
-  <p class="lead auf">Ich konstruiere und drucke kleine 3D-Teile und zeige sie hier. Auf einem Bambu Lab A1 mini und einem Snapmaker U1
-  entstehen kleine Lösungen für Küche, Büro und Werkstatt. Konstruiert und animiert wird mit KI-Hilfe, gedruckt und getestet selbst.</p>
-  <div class="knoepfe auf">
-    <a class="knopf" href="#shorts">Shorts ansehen <span class="pfeil">→</span></a>
-    <a class="knopf zweit" href="projekte/index.html">Projekte</a>
+
+<main class="huelle" id="inhalt">
+<section class="anleitung" aria-labelledby="titel-start">
+<ol class="schritte-anl" role="list">
+
+<li class="anl-schritt erster" id="problem">
+  <span class="nr gross" aria-hidden="true">1</span>
+  <div class="anl-inhalt">
+    <h1 id="titel-start">Ein Problem aus dem Alltag. <span>Ein Teil, das es löst.</span></h1>
+    <p class="lead">Ich konstruiere, drucke und teste kleine Teile für Küche, Büro und Werkstatt und zeige den ganzen Weg. Hier am Beispiel: kleine Sirupflaschen, die in der Kühlschranktür umkippen.</p>
+    <figure class="zeichnung">
+      <img class="strich" src="assets/bilder/strich/strich_sirup.webp" alt="Strichzeichnung: Sirup-Halter mit acht Fächern als Treppe" width="760" height="814">
+      <figcaption><span class="etikett-t">Teil 01</span> Sirup-Halter 2 × 4</figcaption>
+    </figure>
+    <div class="anl-daten"><table class="daten"><tbody><tr><th scope="row">Problem</th><td>kleine Flaschen kippen um</td></tr><tr><th scope="row">Ort</th><td>Kühlschranktür</td></tr><tr><th scope="row">Lösung</th><td>8 Fächer als Treppe</td></tr></tbody></table></div>
   </div>
-  <div class="kennzahlen auf">
-    <div class="kachel"><b data-zahl="2">2</b><span>Drucker</span></div>
-    <div class="kachel"><b data-zahl="5">5</b><span>Projekte</span></div>
-    <div class="kachel"><b data-zahl="3">3</b><span>Shorts</span></div>
-    <div class="kachel"><b data-zahl="0">0</b><span>Cookies</span></div>
+</li>
+
+<li class="anl-schritt" id="konstruktion">
+  <span class="nr" aria-hidden="true">2</span>
+  <div class="anl-inhalt">
+    <h2>Konstruktion</h2>
+    <p>Acht Fächer in zwei Reihen als Treppe, die hinteren stehen höher. So sieht man jedes Etikett. Dreh das Teil selbst: ziehen, wischen oder Pfeiltasten.</p>
+    <div class="drehteil" data-bilder="assets/bilder/strich/dreh/sirup_##.webp" data-anzahl="36" data-start="31" role="group" tabindex="0"
+      aria-roledescription="Drehansicht" aria-label="Sirup-Halter 2 × 4 drehen, mit Pfeiltasten links und rechts">
+      <img class="strich" src="assets/bilder/strich/dreh/sirup_31.webp" alt="Sirup-Halter 2 × 4, um 310 Grad gedreht" width="640" height="603">
+      <span class="winkel" aria-hidden="true">310°</span>
+      <span class="drehhinweis" aria-hidden="true">ziehen zum Drehen</span>
+    </div>
+    <div class="anl-daten"><table class="daten"><tbody><tr><th scope="row">Maße</th><td>117,2 × 144 × 99 mm</td></tr><tr><th scope="row">Material</th><td>PETG</td></tr><tr><th scope="row">Druckzeit</th><td>ca. 8 h 20 min</td></tr><tr><th scope="row">Gewicht</th><td>ca. 202 g</td></tr><tr><th scope="row">Stützen</th><td>keine</td></tr></tbody></table><p class="quelle-t">Zahlen aus der Druckdatei, Bambu Lab A1 mini.</p>
+    <p class="weiter"><a href="projekte/sirup-halter/index.html">Ganze Bauanleitung mit echtem 3D-Modell <svg class="pfeil-s" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a></p></div>
   </div>
-</div></div>
-<div class="laufband" aria-hidden="true"><div class="spur"><ul><li>Bambu Lab A1 mini</li><li>Snapmaker U1</li><li>PETG</li><li>ABS</li><li>SolidCraft (CAD)</li><li>Blender</li><li>OrcaSlicer</li><li>Bambu Studio</li><li>Home Assistant</li><li>Zeitraffer</li><li>MakerWorld</li><li>YouTube Shorts</li></ul><ul><li>Bambu Lab A1 mini</li><li>Snapmaker U1</li><li>PETG</li><li>ABS</li><li>SolidCraft (CAD)</li><li>Blender</li><li>OrcaSlicer</li><li>Bambu Studio</li><li>Home Assistant</li><li>Zeitraffer</li><li>MakerWorld</li><li>YouTube Shorts</li></ul></div></div>
-<main class="huelle">
-<section class="abschnitt" id="shorts">
-  <span class="etikett einblenden">Aus der Werkstatt</span>
-  <h2 class="einblenden">Shorts: vom Problem zum <em>fertigen Teil</em></h2>
-  <p class="unter einblenden">Messen, konstruieren, drucken, jeweils unter einer Minute.</p>
-  <div class="shorts">
-<figure class="short einblenden">
+</li>
+
+<li class="anl-schritt" id="druck">
+  <span class="nr" aria-hidden="true">3</span>
+  <div class="anl-inhalt">
+    <h2>Druck</h2>
+    <p>Jeder Druck läuft über Home Assistant, meine Haussteuerung, und wird als Zeitraffer aufgenommen. Hier ein anderes Teil: der Bithalter für die Lochwand. Oben die Druckerkamera, unten die Seitenkamera.</p>
+    <p class="teilwechsel"><span class="etikett-t">Teil 02</span> Bithalter für die Lochwand</p>
+    <div class="zeitraffer-k">
+      <video src="assets/video/skadis_zeitraffer.mp4" poster="assets/bilder/skadis_zeitraffer_ende.webp" muted loop playsinline preload="none" controls width="720" height="876"
+        aria-label="Zeitraffer: zwei Bithalter werden auf dem Bambu Lab A1 mini gedruckt"></video>
+    </div>
+    <div class="anl-daten"><table class="daten"><tbody><tr><th scope="row">Drucker</th><td>Bambu Lab A1 mini</td></tr><tr><th scope="row">Druckzeit</th><td>3 h 27 min 46 s</td></tr><tr><th scope="row">Gewicht</th><td>81,83 g</td></tr></tbody></table><p class="quelle-t">Bithalter, beide Module zusammen, laut Druckdatei.</p></div>
+  </div>
+</li>
+
+<li class="anl-schritt" id="video">
+  <span class="nr" aria-hidden="true">4</span>
+  <div class="anl-inhalt">
+    <h2>Video</h2>
+    <p>Aus jedem Teil wird ein Short, unter einer Minute.</p>
+    <div class="shorts-reihe">
+<figure class="short ">
   <div class="yt" data-id="0qTm781plgg" data-titel="Sirup-Chaos in der Kühlschranktür? KI konstruiert, ich drucke">
-    <a class="yt-link" href="https://www.youtube.com/shorts/0qTm781plgg" rel="noopener"><img src="assets/bilder/short_sirup.webp" alt="Vorschaubild: Sirup-Halter" width="540" height="960" loading="lazy"><span class="play" aria-hidden="true"></span><span class="yt-marke">YouTube (Google) · lädt erst nach Zustimmung</span></a>
+    <a class="yt-link" href="https://www.youtube.com/shorts/0qTm781plgg" rel="noopener"><img src="assets/bilder/short_sirup.webp" alt="Vorschaubild: Sirup-Halter" width="540" height="960" loading="lazy"><span class="play" aria-hidden="true"></span><span class="yt-marke">YouTube</span></a>
   </div>
   <figcaption><strong>Sirup-Halter</strong><small>Sirup-Chaos in der Kühlschranktür? KI konstruiert, ich drucke</small></figcaption>
 </figure>
-<figure class="short einblenden v1">
+<figure class="short ">
+  <div class="yt" data-id="juHaiaB7lhk" data-titel="Bithalter für die Lochwand – 48 Bits, gedruckt auf dem A1 mini">
+    <a class="yt-link" href="https://www.youtube.com/shorts/juHaiaB7lhk" rel="noopener"><img src="assets/bilder/short_bithalter.webp" alt="Vorschaubild: Bithalter" width="540" height="960" loading="lazy"><span class="play" aria-hidden="true"></span><span class="yt-marke">YouTube</span></a>
+  </div>
+  <figcaption><strong>Bithalter</strong><small>Bithalter für die Lochwand – 48 Bits, gedruckt auf dem A1 mini</small></figcaption>
+</figure>
+<figure class="short ">
   <div class="yt" data-id="V2r4JGvmjco" data-titel="Z-Offset wandert? Nicht dran drehen!">
-    <a class="yt-link" href="https://www.youtube.com/shorts/V2r4JGvmjco" rel="noopener"><img src="assets/bilder/short_hotend.webp" alt="Vorschaubild: Hotend A1 mini" width="540" height="960" loading="lazy"><span class="play" aria-hidden="true"></span><span class="yt-marke">YouTube (Google) · lädt erst nach Zustimmung</span></a>
+    <a class="yt-link" href="https://www.youtube.com/shorts/V2r4JGvmjco" rel="noopener"><img src="assets/bilder/short_hotend.webp" alt="Vorschaubild: Hotend A1 mini" width="540" height="960" loading="lazy"><span class="play" aria-hidden="true"></span><span class="yt-marke">YouTube</span></a>
   </div>
   <figcaption><strong>Hotend A1 mini</strong><small>Z-Offset wandert? Nicht dran drehen!</small></figcaption>
 </figure>
-<figure class="short einblenden v2">
+<figure class="short ">
   <div class="yt" data-id="7aeF0YlQs80" data-titel="Deckel verloren? Die KI konstruiert, der 3D-Drucker druckt">
-    <a class="yt-link" href="https://www.youtube.com/shorts/7aeF0YlQs80" rel="noopener"><img src="assets/bilder/short_deckel.webp" alt="Vorschaubild: Ersatzdeckel" width="540" height="960" loading="lazy"><span class="play" aria-hidden="true"></span><span class="yt-marke">YouTube (Google) · lädt erst nach Zustimmung</span></a>
+    <a class="yt-link" href="https://www.youtube.com/shorts/7aeF0YlQs80" rel="noopener"><img src="assets/bilder/short_deckel.webp" alt="Vorschaubild: Ersatzdeckel" width="540" height="960" loading="lazy"><span class="play" aria-hidden="true"></span><span class="yt-marke">YouTube</span></a>
   </div>
   <figcaption><strong>Ersatzdeckel</strong><small>Deckel verloren? Die KI konstruiert, der 3D-Drucker druckt</small></figcaption>
 </figure>
-  </div>
-  <p class="hinweis">Bis zum Klick werden nur Vorschaubilder von dieser Seite gezeigt. Beim Antippen erscheint am Video ein Hinweis, erst „Video laden“ verbindet mit YouTube (Google, auch USA). Mehr dazu in der <a href="datenschutz/index.html">Datenschutzerklärung</a>.</p>
-</section>
-<section class="abschnitt">
-  <span class="etikett einblenden">Zum Anfassen</span>
-  <h2 class="einblenden">Dreh den <em>Sirup-Halter</em></h2>
-  <p class="unter einblenden">Mit Maus, Finger oder Pfeiltasten. Gerendert in Blender direkt aus der Druckdatei-Geometrie.</p>
-  <div class="drehen">
-    <div class="drehbuehne einblenden" data-bilder="assets/bilder/dreh/sirup_##.webp" data-anzahl="36" role="img" aria-label="Drehansicht Sirup-Halter 2 × 4, mit Maus, Finger oder Pfeiltasten drehen">
-      <span class="boden"></span><img src="assets/bilder/dreh/sirup_00.webp" alt="" width="600" height="450"><span class="winkel">000°</span><button type="button" class="knopf klein hell drehknopf" data-echt3d="assets/modelle/sirup_2x4.stl" data-lib="assets/js/lib/" data-farbe="#3b82f6">Echtes 3D ⟲</button><span class="drehhinweis">← ziehen zum Drehen →</span>
     </div>
-    <div class="einblenden v1">
-      <h3>Sirup-Halter 2 × 4</h3>
-      <p style="color:var(--leise);margin:0">Acht Fächer als Treppe, die hinteren stehen höher. So sieht man jedes Etikett. Gedruckt ohne Stützen auf dem A1 mini.</p>
-      <div class="chips"><span class="chip">117,2 × 144 × 99 mm</span><span class="chip">PETG</span><span class="chip">ca. 8 h 20 min</span><span class="chip">ca. 202 g</span><span class="chip">ohne Stützen</span></div>
-      <div class="knoepfe" style="justify-content:flex-start;margin-top:18px"><a class="knopf" href="projekte/sirup-halter/index.html">Zum Projekt <span class="pfeil">→</span></a></div>
+    <p class="hinweis">Bis zum Klick werden nur Vorschaubilder von dieser Seite gezeigt. Beim Antippen erscheint am Video ein Hinweis, erst „Video laden“ verbindet mit YouTube (Google, auch USA). Mehr dazu in der <a href="datenschutz/index.html">Datenschutzerklärung</a>.</p>
+  </div>
+</li>
+
+<li class="anl-schritt letzter" id="folgen">
+  <span class="nr" aria-hidden="true">5</span>
+  <div class="anl-inhalt endkarte">
+    <h2>Folgen, damit du das nächste Teil nicht verpasst.</h2>
+    <p>Neue Teile kommen zuerst als Short auf YouTube und Instagram.</p>
+    <div class="folgen-knoepfe">
+      <a class="k-abo gross" href="https://www.youtube.com/@threedelex?sub_confirmation=1" rel="noopener"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><span>Auf YouTube abonnieren</span></a>
+      <a class="k-zweit" href="https://www.instagram.com/threedelex/" rel="noopener"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false" fill="currentColor"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg><span>Instagram @threedelex</span></a>
     </div>
+    <p class="nebenweg">Selbst drucken? <a href="https://makerworld.com/de/@threedelex" rel="noopener">Druckdateien auf MakerWorld <svg class="pfeil-s" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M4 12L12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a></p>
   </div>
+</li>
+</ol>
 </section>
-<section class="abschnitt">
-  <span class="etikett einblenden">Projekte</span>
-  <h2 class="einblenden">Was fertig ist und <em>woran ich baue</em></h2>
-  <p class="unter einblenden">Jedes Teil löst ein kleines Problem. Die Leiste zeigt, wie weit es ist.</p>
-<div class="slider projekte einblenden" data-autoplay="5000" aria-roledescription="Karussell" aria-label="Projekte">
-<div class="slider-spur">
-<a class="karte projektkarte top" href="projekte/kuehlschrankbox/index.html"><span class="top-band">★ Vorzeigeprojekt</span>
-  <div class="bildrahmen"><img src="assets/bilder/kuehlbox_karte.webp" alt="Render: Rahmen der Kühlschrankbox" width="1200" height="900" loading="lazy"></div>
-  <div class="inhalt"><span class="marker arbeit">In Arbeit</span><h3>Kühlschrankbox</h3><p>Der ganze Weg in einem Teil: parametrisches CAD, FieldCraft-Simulation, Slicen und Druck über Home Assistant. Klickkraft von 3 N auf 46 N gesteigert.</p>
-  <div class="stufen" aria-label="Fortschritt"><span class="stufe fertig"><i></i>Konstruktion</span><span class="stufe laeuft"><i></i>Druck</span><span class="stufe "><i></i>Video</span><span class="stufe "><i></i>MakerWorld</span></div><span class="mehr">Zum Projekt →</span></div>
-</a>
-<a class="karte projektkarte" href="projekte/sirup-halter/index.html">
-  <div class="bildrahmen"><img src="assets/bilder/sirup_01_titel.webp" alt="Render: Sirup-Halter 2 × 4 und 2 × 2" width="1200" height="900" loading="lazy"></div>
-  <div class="inhalt"><span class="marker">Veröffentlicht</span><h3>Sirup-Halter</h3><p>Gestufte Fächer für kleine Sirupflaschen: 2 × 4 für die Kühlschranktür, 2 × 2 für daneben. Ohne Stützen.</p>
-  <div class="stufen" aria-label="Fortschritt"><span class="stufe fertig"><i></i>Konstruktion</span><span class="stufe fertig"><i></i>Druck</span><span class="stufe fertig"><i></i>Video</span><span class="stufe fertig"><i></i>MakerWorld</span></div><span class="mehr">Zum Projekt →</span></div>
-</a>
-<a class="karte projektkarte" href="projekte/briefbox/index.html">
-  <div class="bildrahmen"><img src="assets/bilder/briefbox.webp" alt="CAD-Ansicht: Briefbox mit vier gestuften Fächern" width="1200" height="900" loading="lazy"></div>
-  <div class="inhalt"><span class="marker arbeit">In Arbeit</span><h3>Briefbox</h3><p>Briefständer mit vier gestuften Fächern und Etikettfeldern, damit die Post nicht mehr lose herumliegt.</p>
-  <div class="stufen" aria-label="Fortschritt"><span class="stufe fertig"><i></i>Konstruktion</span><span class="stufe fertig"><i></i>Druck</span><span class="stufe laeuft"><i></i>Video</span><span class="stufe "><i></i>MakerWorld</span></div><span class="mehr">Zum Projekt →</span></div>
-</a>
-<a class="karte projektkarte" href="projekte/blink-halter/index.html">
-  <div class="bildrahmen"><img src="assets/bilder/blink_halter.webp" alt="CAD-Ansicht: Kamerahalter für die Druckerhaube" width="1200" height="900" loading="lazy"></div>
-  <div class="inhalt"><span class="marker arbeit">In Arbeit</span><h3>Kamerahalter für die Druckerhaube</h3><p>Hält eine kleine Kamera schräg über dem Snapmaker U1, damit der Zeitraffer klar wird.</p>
-  <div class="stufen" aria-label="Fortschritt"><span class="stufe fertig"><i></i>Konstruktion</span><span class="stufe laeuft"><i></i>Druck</span><span class="stufe "><i></i>Video</span><span class="stufe "><i></i>MakerWorld</span></div><span class="mehr">Zum Projekt →</span></div>
-</a>
-<a class="karte projektkarte" href="projekte/skadis-bithalter/index.html">
-  <div class="bildrahmen"><img src="assets/bilder/skadis_karte.webp" alt="Render: Bithalter mit 24 Bits und Bitaufsatz im Fach" width="1200" height="900" loading="lazy"></div>
-  <div class="inhalt"><span class="marker">Im Einsatz</span><h3>Bithalter für die Lochwand</h3><p>48 Bits und ein Bitaufsatz an der IKEA-SKÅDIS-Lochwand: zwei Module mit je 24 schrägen Aufnahmen, einfach eingehängt.</p>
-  <div class="stufen" aria-label="Fortschritt"><span class="stufe fertig"><i></i>Konstruktion</span><span class="stufe fertig"><i></i>Druck</span><span class="stufe fertig"><i></i>Video</span><span class="stufe "><i></i>MakerWorld</span></div><span class="mehr">Zum Projekt →</span></div>
-</a>
-</div>
-<div class="slider-steuer"><div class="punkte"></div>
-<div class="pfeile"><button type="button" data-zurueck aria-label="Zurück">←</button><button type="button" data-vor aria-label="Weiter">→</button></div></div>
-</div>
-</section>
-<section class="abschnitt">
-  <span class="etikett einblenden">Zeitraffer</span>
-  <h2 class="einblenden">Der Druck <em>im Zeitraffer</em></h2>
-  <p class="unter einblenden">Echter Zeitraffer aus Home Assistant: die Briefbox auf dem Snapmaker U1. Mitten im Druck war das schwarze ABS leer, weiter ging es in Gelb.</p>
-  <div class="zr-video einblenden">
-  <video src="assets/video/briefbox_zeitraffer.mp4" poster="assets/bilder/briefbox_zeitraffer_start.webp" muted loop playsinline preload="none" controls width="960" height="540"
-    aria-label="Zeitraffer: Briefbox wird auf dem Snapmaker U1 gedruckt"></video>
-  <span class="zr-anzeige">Zeitraffer</span>
-</div>
-</section>
-<section class="abschnitt">
-  <span class="etikett einblenden">Ablauf</span>
-  <h2 class="einblenden">So entsteht <em>ein Teil</em></h2>
-  <div class="schritte einblenden">
-    <div class="schritt"><h3>Problem</h3><p>Etwas kippt, fehlt oder liegt herum. Erst wird gemessen.</p></div>
-    <div class="schritt"><h3>Konstruktion</h3><p>Parametrisch im CAD, mit KI-Hilfe. Erst eine Skizze, dann das Modell.</p></div>
-    <div class="schritt"><h3>Druck</h3><p>Slicen, drucken, Zeitraffer aufnehmen. Die Zahlen kommen aus der echten Druckdatei.</p></div>
-    <div class="schritt"><h3>Teilen</h3><p>Als Short auf YouTube und, wenn es taugt, als Druckdatei auf MakerWorld.</p></div>
-  </div>
-  <div class="knoepfe einblenden" style="justify-content:flex-start;margin-top:22px">
-    <a class="knopf" href="https://www.youtube.com/@threedelex" rel="noopener">YouTube @threedelex <span class="pfeil">→</span></a>
-    <a class="knopf zweit" href="https://makerworld.com/de/@threedelex" rel="noopener" style="color:var(--text)">Auf MakerWorld</a>
-  </div>
+
+<section class="weitere" aria-labelledby="titel-weitere">
+  <h2 id="titel-weitere">Noch eine Bauanleitung</h2>
+  <ul class="teileliste" role="list"><li><a class="teil" href="projekte/skadis-bithalter/index.html">
+  <span class="teil-bild"><img class="strich" src="assets/bilder/strich/klein_bithalter.webp" alt="" width="120" height="120" loading="lazy"></span>
+  <span class="teil-text"><span class="etikett-t">Teil 02</span><b>Bithalter für die Lochwand</b><span>48 Bits und ein Bitaufsatz an der IKEA-SKÅDIS-Lochwand: zwei Module mit je 24 schrägen Aufnahmen, einfach eingehängt.</span><span class="stand">Im Einsatz</span></span>
+</a></li></ul>
+  <p class="weiter">Weitere Teile sind in Arbeit. <a href="projekte/index.html">Alle Projekte <svg class="pfeil-s" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a></p>
 </section>
 </main>
 <footer class="fuss">
@@ -144,6 +134,7 @@
     <div>
       <p class="ki">Konstruktion und Animation mit KI-Hilfe</p>
       <p>threedelex – 3D-Druck-Projekte und Videos. Keine Cookies, nur eine anonyme Zählung der Seitenaufrufe.</p>
+      <p class="anfrage">Ein Teil anfertigen lassen? <a href="kontakt/index.html">Schreib mir über das Kontaktformular</a>.</p>
     </div>
     <nav class="sozial" aria-label="threedelex in sozialen Netzwerken"><a href="https://www.youtube.com/@threedelex" rel="noopener" aria-label="threedelex auf YouTube"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false" fill="#ff0033"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://www.instagram.com/threedelex/" rel="noopener" aria-label="threedelex auf Instagram"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false" fill="#e4405f"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596404622083" rel="noopener" aria-label="threedelex auf Facebook"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false" fill="#0866ff"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a></nav>
     <nav aria-label="Rechtliches"><a href="impressum/index.html">Impressum</a><a href="datenschutz/index.html">Datenschutz</a></nav>
@@ -151,6 +142,7 @@
 </footer>
 <script src="assets/js/shorts.js" defer></script>
 <script src="assets/js/effekte.js" defer></script>
+<script src="assets/js/werkstatt.js" defer></script>
 <img src="https://threedelex.goatcounter.com/count?p=/" alt="" width="1" height="1" style="position:absolute;left:-9999px" aria-hidden="true" referrerpolicy="no-referrer">
 </body>
 </html>
