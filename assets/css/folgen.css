@@ -1,5 +1,5 @@
 /* threedelex – kleine Ergänzungen zu stil.css (12.12.2026): Abo-Weg im Kopf und am Ende, bessere Kontraste, keine Dauerbewegung */
-/* Kopf: Abonnieren + Instagram */
+/* Kopf: Abonnieren (Instagram-Knopf seit 13.12.2026 entfernt, Konto gesperrt) */
 .kopf-folgen { display: flex; align-items: center; gap: 8px; }
 .knopf-abo { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; padding: 0 15px; border-radius: 999px;
   background: #c2410c; color: #fff; font-weight: 700; font-size: .95rem; text-decoration: none; }
@@ -42,7 +42,7 @@
 /* Kennzahlen: drei echte Werte statt „0 Cookies“ (13.12.2026) */
 .kennzahlen { grid-template-columns: repeat(3, 1fr); max-width: 540px; }
 
-/* Schmale Handys (375 px): Logo, Abonnieren und Instagram passen in eine Zeile */
+/* Schmale Handys (375 px): Logo und Abonnieren passen in eine Zeile */
 @media (max-width: 400px) {
   .marke { font-size: 1.12rem; gap: 8px; }
   .knopf-abo { padding: 0 11px; gap: 5px; font-size: .88rem; }
