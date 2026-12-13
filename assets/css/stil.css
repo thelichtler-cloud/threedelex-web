@@ -392,14 +392,14 @@ body.ebene-offen { overflow: hidden; }
 /* ================= Vorzeigeprojekt ================= */
 .projektkarte { position: relative; }
 .projektkarte.top { border: 2px solid var(--orange); box-shadow: 0 0 0 4px rgba(236, 106, 44, .14), var(--schatten); }
-.top-band { position: absolute; top: 12px; left: 12px; z-index: 2; padding: 5px 11px; border-radius: 999px; background: var(--orange); color: #fff;
+.top-band { position: absolute; top: 12px; left: 12px; z-index: 2; padding: 5px 11px; border-radius: 999px; background: var(--orange); color: var(--navy);
   font-size: .75rem; font-weight: 800; letter-spacing: .03em; box-shadow: 0 4px 16px rgba(236, 106, 44, .5); }
-.seitenkopf .marker.top-marker { background: var(--orange); color: #fff; }
+.seitenkopf .marker.top-marker { background: var(--orange); color: var(--navy); }
 .vorzeige { position: relative; margin-top: 26px; padding: 22px 18px 18px; border-radius: 20px; color: #fff; overflow: hidden; isolation: isolate;
   background: radial-gradient(120% 140% at 0% 0%, #1d3358 0%, var(--navy) 55%, var(--navy-tief) 100%); box-shadow: var(--schatten); border: 1px solid rgba(236, 106, 44, .45); }
 .vorzeige h3 { font-size: 1.35rem; margin: 10px 0 4px; }
 .vorzeige p { color: #c9d3e1; margin: 0 0 14px; max-width: 680px; }
-.top-abzeichen { display: inline-flex; padding: 5px 12px; border-radius: 999px; background: var(--orange); color: #fff; font-size: .75rem; font-weight: 800; letter-spacing: .04em; box-shadow: 0 4px 16px rgba(236, 106, 44, .5); }
+.top-abzeichen { display: inline-flex; padding: 5px 12px; border-radius: 999px; background: var(--orange); color: var(--navy); font-size: .75rem; font-weight: 800; letter-spacing: .04em; box-shadow: 0 4px 16px rgba(236, 106, 44, .5); }
 .kette { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); counter-reset: k; }
 .kette li { position: relative; padding: 12px 12px 12px 44px; border-radius: 14px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .1); }
 .kette li::before { counter-increment: k; content: counter(k); position: absolute; left: 12px; top: 12px; width: 22px; height: 22px; border-radius: 50%;
